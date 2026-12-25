@@ -12,6 +12,8 @@ omarchy theme install https://github.com/ChetanThapliyal/omarchy-ember-harbor-th
 
 Switch wallpapers with `omarchy theme bg next`.
 
+You can also install it by name from the [theme store](https://themes.omarchy.org) with `omarchy theme install ember-harbor`. Store installs get the same palette, wallpapers and gradient borders, but Omarchy generates the bar, menu and btop styling itself. Use the URL above for the tuned versions described below.
+
 ## Details
 
 - **Borders:** the active window carries an orange, amber and rose gradient. Inactive windows fade into the stone. Menus, notifications, bar dropdowns and the volume popup share the gradient.
