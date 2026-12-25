@@ -50,7 +50,7 @@ base-size = 12
 background       = "#211e1b"
 background-alpha = 1.0
 text             = "#d6d3d1"
-border           = "#78716c"
+border           = "hyprland.active-border"
 border-alpha     = 1.0
 border-width     = 1
 

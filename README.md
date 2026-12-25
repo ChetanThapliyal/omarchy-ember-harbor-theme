@@ -14,7 +14,7 @@ Switch wallpapers with `omarchy theme bg next`.
 
 ## Details
 
-- **Borders:** the active window carries an orange, amber and rose gradient. Inactive windows fade into the stone.
+- **Borders:** the active window carries an orange, amber and rose gradient. Inactive windows fade into the stone. Menus, notifications, bar dropdowns and the volume popup share the gradient.
 - **Depth:** the bar is darker than the windows, and menus, notifications and popups sit slightly above them.
 - **Selection:** menus and the launcher mark the current row with an ember tint.
 - **btop:** every load graph runs from amber through orange to rose. Free and available memory stay stone.
@@ -24,7 +24,7 @@ Switch wallpapers with `omarchy theme bg next`.
 
 ## Wallpapers
 
-![The six wallpapers](assets/wallpapers.webp)
+![The eight wallpapers](assets/wallpapers.webp)
 
 | File | Scene |
 | --- | --- |
@@ -33,9 +33,13 @@ Switch wallpapers with `omarchy theme bg next`.
 | `3-one-running` | A wall of containers, exactly one of them running. |
 | `4-passage` | A single ship crossing open water at night. |
 | `5-current` | A ribbon of orange, amber and rose. |
+| `6-launch-pad` | Photo: Launch Pad 39A against a deep red sunset. |
+| `7-orbital-sunrise` | Photo: sunrise seen from the International Space Station. |
 | `omarchy` | The Omarchy wordmark in the theme's gradient. |
 
-All six are 3840 × 2160 WebP. The five numbered scenes were generated with Google's Gemini image model for this theme, then upscaled with waifu2x. The wordmark is Omarchy's own logo, recolored.
+All eight are 3840 × 2160 WebP. Scenes 1 to 5 were generated with Google's Gemini image model for this theme, then upscaled with waifu2x. The wordmark is Omarchy's own logo, recolored.
+
+The two photos are courtesy of NASA, cropped and resized: [KSC-08pd3185](https://images.nasa.gov/details/KSC-08pd3185) and [iss065e013242](https://images.nasa.gov/details/iss065e013242). NASA does not endorse this theme, and the photos are not covered by its MIT license.
 
 ## Palette
 
