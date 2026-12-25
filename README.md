@@ -7,10 +7,7 @@ Ember orange on near-black warm stone. A dark theme about a container port at ni
 ## Install
 
 ```sh
-git clone https://github.com/ChetanThapliyal/omarchy-builds
-mkdir -p ~/.config/omarchy/themes
-cp -r omarchy-builds/themes/ember-harbor ~/.config/omarchy/themes/
-omarchy theme set ember-harbor
+omarchy theme install https://github.com/ChetanThapliyal/omarchy-ember-harbor-theme
 ```
 
 Switch wallpapers with `omarchy theme bg next`.
@@ -27,7 +24,7 @@ Switch wallpapers with `omarchy theme bg next`.
 
 ## Wallpapers
 
-![The five wallpapers](assets/wallpapers.webp)
+![The six wallpapers](assets/wallpapers.webp)
 
 | File | Scene |
 | --- | --- |
@@ -36,8 +33,9 @@ Switch wallpapers with `omarchy theme bg next`.
 | `3-one-running` | A wall of containers, exactly one of them running. |
 | `4-passage` | A single ship crossing open water at night. |
 | `5-current` | A ribbon of orange, amber and rose. |
+| `omarchy` | The Omarchy wordmark in the theme's gradient. |
 
-All five are 3840 × 2160 WebP. They were generated with Google's Gemini image model for this theme, then upscaled with waifu2x.
+All six are 3840 × 2160 WebP. The five numbered scenes were generated with Google's Gemini image model for this theme, then upscaled with waifu2x. The wordmark is Omarchy's own logo, recolored.
 
 ## Palette
 
